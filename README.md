@@ -1,5 +1,7 @@
 # diaphano-data-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-auren1c-diaphano-data-mcp-2a0dc1a6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-auren1c-diaphano-data-mcp-2a0dc1a6)
+
 Give **Claude Desktop, Cursor, Windsurf, Cline, or any MCP-compatible AI agent** live access to **75+ production web scrapers & structured data APIs** from [Diaphano Data](https://diaphano.us) — including **Meta Ads Library**, **BidNet government RFPs**, **Kalshi prediction markets**, **Greenhouse/Lever/Ashby jobs**, **Congress trades**, **Reddit**, **Threads**, **SEC EDGAR**, and more.
 
 - **Full Interactive Catalog & Code Snippets:** [diaphano.us](https://diaphano.us)
