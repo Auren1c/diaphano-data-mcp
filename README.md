@@ -1,7 +1,8 @@
 # diaphano-data-mcp
 
-Give **Claude Desktop, Cursor, Windsurf, Cline, or any MCP-compatible AI agent** live access to **75+ production web scrapers & structured data APIs** from [Diaphano Data](https://diaphano.us) — including **Meta Ads Library**, **BidNet government RFPs**, **Kalshi prediction markets**, **Greenhouse/Lever/Ashby jobs**, **Congress trades**, **Reddit**, **Threads**, **SEC EDGAR**, and more.
+Give **Claude Desktop, Cursor, Windsurf, Cline, or any MCP-compatible AI agent** live access to **77+ production web scrapers & structured data APIs** from [Diaphano Data](https://diaphano.us) — including **Polymarket & Kalshi prediction markets**, **SEC Form 4 insider trading**, **Y Combinator startup leads**, **Meta Ads Library**, **BidNet government RFPs**, **Greenhouse/Lever/Ashby jobs**, **Congress trades**, **Reddit**, **Threads**, **SEC EDGAR**, and more.
 
+- **Live Polymarket × Kalshi Spread Terminal:** [diaphano.us/markets](https://diaphano.us/markets/) ([`spreads.json`](https://diaphano.us/markets/api/spreads.json) · [`movers.json`](https://diaphano.us/markets/api/movers.json))
 - **Full Interactive Catalog & Code Snippets:** [diaphano.us](https://diaphano.us)
 - **Apify Store Publisher:** [apify.com/aurenic](https://apify.com/aurenic)
 - **Machine-Readable Catalog:** [diaphano.us/catalog.json](https://diaphano.us/catalog.json) · [llms.txt](https://diaphano.us/llms.txt)
@@ -21,7 +22,7 @@ Add this to your `claude_desktop_config.json`, Cursor `.cursor/mcp.json`, or any
         "-y",
         "@apify/actors-mcp-server",
         "--actors",
-        "aurenic/meta-ads-library-scraper,aurenic/polymarket-prediction-markets-scraper,aurenic/bidnet-direct-scraper,aurenic/kalshi-prediction-markets-scraper,aurenic/ats-jobs-scraper,aurenic/congress-trades-scraper,aurenic/sec-edgar-scraper,aurenic/bringatrailer-scraper,aurenic/beehiiv-newsletter-scraper,aurenic/reddit-scraper,aurenic/threads-scraper,aurenic/email-finder-scraper,aurenic/domain-intel-scraper"
+        "aurenic/meta-ads-library-scraper,aurenic/polymarket-prediction-markets-scraper,aurenic/sec-form4-insider-trading-scraper,aurenic/y-combinator-companies-scraper,aurenic/bidnet-direct-scraper,aurenic/kalshi-prediction-markets-scraper,aurenic/ats-jobs-scraper,aurenic/congress-trades-scraper,aurenic/sec-edgar-scraper,aurenic/bringatrailer-scraper,aurenic/beehiiv-newsletter-scraper,aurenic/reddit-scraper,aurenic/threads-scraper,aurenic/email-finder-scraper,aurenic/domain-intel-scraper"
       ],
       "env": {
         "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
@@ -41,6 +42,8 @@ Add this to your `claude_desktop_config.json`, Cursor `.cursor/mcp.json`, or any
 |---|---|---|---|
 | `aurenic/meta-ads-library-scraper` | Keyless Meta (Facebook & Instagram) Ad Library search by keyword, page ID, or URL | $0.50 / 1k results | [Docs](https://diaphano.us/actors/meta-ads-library-scraper/) |
 | `aurenic/polymarket-prediction-markets-scraper` | Polymarket live Yes/No odds, 24h volume, liquidity, events & CLOB orderbooks | $0.40 / 1k results | [Apify](https://apify.com/aurenic/polymarket-prediction-markets-scraper) |
+| `aurenic/sec-form4-insider-trading-scraper` | Official SEC EDGAR Form 4 insider buys, sells & option exercises parsed from XML | $0.75 / 1k filings | [Apify](https://apify.com/aurenic/sec-form4-insider-trading-scraper) |
+| `aurenic/y-combinator-companies-scraper` | 6,400+ Y Combinator startups filtered by batch, industry, stage & hiring status | $0.50 / 1k results | [Apify](https://apify.com/aurenic/y-combinator-companies-scraper) |
 | `aurenic/bidnet-direct-scraper` | Public-sector government bids, RFPs & procurement opportunities | $1.20 / 1k results | [Docs](https://diaphano.us/actors/bidnet-direct-scraper/) |
 | `aurenic/kalshi-prediction-markets-scraper` | Kalshi market prices, odds, events & contract metadata | $0.40 / 1k results | [Docs](https://diaphano.us/actors/kalshi-prediction-markets-scraper/) |
 | `aurenic/ats-jobs-scraper` | Job postings across Greenhouse, Lever, Ashby & Workday | Pay per event | [Docs](https://diaphano.us/actors/ats-jobs-scraper/) |
