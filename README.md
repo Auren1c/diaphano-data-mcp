@@ -1,8 +1,11 @@
 # diaphano-data-mcp
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Auren1c/diaphano-data-mcp/blob/main/notebooks/predspread_quant_backtest.ipynb)
+
 Give **Claude Desktop, Cursor, Windsurf, Cline, or any MCP-compatible AI agent** live access to **77+ production web scrapers & structured data APIs** from [Diaphano Data](https://diaphano.us) — including **Polymarket & Kalshi prediction markets**, **SEC Form 4 insider trading**, **Y Combinator startup leads**, **Meta Ads Library**, **BidNet government RFPs**, **Greenhouse/Lever/Ashby jobs**, **Congress trades**, **Reddit**, **Threads**, **SEC EDGAR**, and more.
 
 - **Live Polymarket × Kalshi Spread Terminal:** [diaphano.us/markets](https://diaphano.us/markets/) ([`spreads.json`](https://diaphano.us/markets/api/spreads.json) · [`movers.json`](https://diaphano.us/markets/api/movers.json))
+- **Colab Quant & Semantic Arb Notebook:** [`notebooks/predspread_quant_backtest.ipynb`](notebooks/predspread_quant_backtest.ipynb) — free GPU semantic matcher (`BAAI/bge-small-en-v1.5`), net fee-adjusted edge charts & 24h movers
 - **Full Interactive Catalog & Code Snippets:** [diaphano.us](https://diaphano.us)
 - **Apify Store Publisher:** [apify.com/aurenic](https://apify.com/aurenic)
 - **Machine-Readable Catalog:** [diaphano.us/catalog.json](https://diaphano.us/catalog.json) · [llms.txt](https://diaphano.us/llms.txt)
