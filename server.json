@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.auren1c/diaphano-data-mcp",
+  "title": "Diaphano Data",
+  "description": "Live prediction-market arbitrage spreads, 5-exchange perp funding rates, DeFi stablecoin yields, SEC Form 4 insider buys, Form D raises, SAM.gov RFPs, and 6,426 YC startups.",
+  "repository": {
+    "url": "https://github.com/Auren1c/diaphano-data-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://diaphano.us/mcp"
+    }
+  ]
+}
