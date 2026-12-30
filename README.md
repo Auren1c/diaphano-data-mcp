@@ -1,5 +1,7 @@
 # diaphano-data-mcp
 
+[![Auren1c/diaphano-data-mcp MCP server](https://glama.ai/mcp/servers/Auren1c/diaphano-data-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Auren1c/diaphano-data-mcp)
+[![Diaphano Data MCP connector](https://glama.ai/mcp/connectors/io.github.Auren1c/diaphano-data-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Auren1c/diaphano-data-mcp)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Auren1c/diaphano-data-mcp/blob/main/notebooks/predspread_quant_backtest.ipynb)
 [![Equity Pullback Backtest](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Auren1c/diaphano-data-mcp/blob/main/notebooks/equity_pullback_regime_backtest.ipynb)
 
@@ -13,6 +15,15 @@ Give **Claude Desktop, Cursor, Windsurf, Cline, or any MCP-compatible AI agent**
 - **Full Interactive Catalog & Code Snippets:** [diaphano.us](https://diaphano.us)
 - **Apify Store Publisher:** [apify.com/aurenic](https://apify.com/aurenic)
 - **Machine-Readable Catalog:** [diaphano.us/catalog.json](https://diaphano.us/catalog.json) · [llms.txt](https://diaphano.us/llms.txt)
+
+---
+
+## Try on Glama
+
+`diaphano-data-mcp` is listed on Glama as both an [MCP Server](https://glama.ai/mcp/servers/Auren1c/diaphano-data-mcp) and a hosted [MCP Connector](https://glama.ai/mcp/connectors/io.github.Auren1c/diaphano-data-mcp). Before installing or connecting, you can:
+
+- browse the server's tools and check its quality score on [glama.ai/mcp/servers/Auren1c/diaphano-data-mcp](https://glama.ai/mcp/servers/Auren1c/diaphano-data-mcp)
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
