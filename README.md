@@ -16,6 +16,36 @@ Give **Claude Desktop, Cursor, Windsurf, Cline, or any MCP-compatible AI agent**
 
 ---
 
+## Zero-Auth Remote MCP Server (`https://diaphano.us/mcp`)
+
+Connect directly over **Streamable HTTP** (`protocolVersion: 2025-03-26`) with **no API key required** for the free tier (up to 15 rows per endpoint). Send an optional `X-API-Key` header for up to 500 rows per request.
+
+```json
+{
+  "mcpServers": {
+    "diaphano-remote": {
+      "url": "https://diaphano.us/mcp"
+    }
+  }
+}
+```
+
+### Live Remote Tools (9)
+
+| Tool | Description |
+|---|---|
+| `get_predspread_arbs` | Live Polymarket vs Kalshi cross-venue arbitrage spreads (15 rows free; 500 with `X-API-Key`). |
+| `get_prediction_movers` | Top 24h and 1h probability movers across Polymarket and Kalshi. |
+| `get_funding_rate_arbs` | Live 5-exchange perpetual funding rate arbitrage spreads (Binance, Bybit, Gate.io, Hyperliquid, dYdX v4). |
+| `get_defi_stablecoin_yields` | Verified DeFi stablecoin yield pools (>= $1M TVL) across Base, Ethereum, Arbitrum, Solana, and more. |
+| `get_sec_form4_insiders` | Live SEC Form 4 corporate insider transactions and open-market buys (tx code P). |
+| `get_sec_formd_raises` | Freshly filed SEC Form D startup fundraises (defaults to operating companies). |
+| `search_federal_rfps` | Active US federal government RFPs and solicitations indexed from SAM.gov. |
+| `search_yc_startups` | Search 6,426 Y Combinator startups by keyword, batch, and hiring status. |
+| `get_daily_alpha_brief` | Latest daily Diaphano Alpha Brief synthesis and simulated paper-trading ledger summary. |
+
+---
+
 ## Quick Start (60 Seconds)
 
 Add this to your `claude_desktop_config.json`, Cursor `.cursor/mcp.json`, or any MCP client config (using the official Apify MCP server):
